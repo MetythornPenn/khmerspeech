@@ -15,6 +15,7 @@ from . import (
   phone_numbers,
   punctuations,
   repeater,
+  spellings,
   urls,
   quotings,
 )
@@ -29,6 +30,7 @@ __all__ = [
   "decimals",
   "hashtags",
   "license_plate",
+  "spellings",
   "normalize",
   "ordinals",
   "parenthesis",

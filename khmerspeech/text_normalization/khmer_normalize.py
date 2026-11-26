@@ -831,4 +831,9 @@ def normalize(text: str):
   # remove repeating repeater
   text = re.sub(r"[^\S\r\n]+ៗ", "ៗ", text)
 
+  # drop a trailing period right after a number (end of text or before space),
+  # so "6.1." reads as "ប្រាំមួយចុចមួយ" not "...ចុចមួយចុច"; the decimal point
+  # inside "6.1" stays because it is followed by a digit, not whitespace/end.
+  text = re.sub(r"(?<=\d)\.(?=\s|$)", "", text)
+
   return text

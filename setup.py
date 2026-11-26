@@ -5,7 +5,7 @@ with open("README.md", "r") as f:
 
 setuptools.setup(
   name="khmerspeech",
-  version="0.3.0",
+  version="0.3.1",
   description="A Khmer Speech Toolkit.",
   long_description=long_description,
   long_description_content_type="text/markdown",
